@@ -1,0 +1,11 @@
+apply plugin: 'base'
+
+version = '1.2.10'
+group = 'local.rpgpatrol'
+
+task bundle(type: Exec) {
+    description = 'Build and check the Forge client mod using installed PCL libraries.'
+    workingDir projectDir
+    commandLine 'powershell.exe', '-NoProfile', '-File', file('tools/build-local.ps1').absolutePath
+}
+assemble.dependsOn(bundle)

@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "rpgpatrol",
+    "name": "RPG Patrol",
+    "description": "Client-side route patrol controls for Minecraft 1.12.2.",
+    "version": "1.2.10",
+    "mcversion": "1.12.2",
+    "clientSideOnly": true
+  }
+]
